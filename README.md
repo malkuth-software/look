@@ -18,3 +18,7 @@ the shell limits them. The design follows from the study.
 - Boolean logic is conditional fusion.
 - `|` is a pipe. Chaining has its own operator, so a call reads as one shared system.
 - look is local. On another host it is installed there and called through `sh`.
+
+## Licence
+
+MIT. See LICENSE.
